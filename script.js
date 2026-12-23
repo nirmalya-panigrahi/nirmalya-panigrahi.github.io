@@ -58,11 +58,11 @@ const APPS = [
   // 5. Health & Wellbeing (bg-teal-600)
   { name: "Medical Calc", desc: "Healthcare professional tool", color: "bg-teal-600", icon: "fa-solid fa-stethoscope", href: "https://np-medical-calc.vercel.app/" },
   { name: "CogniCare", desc: "Cognitive health and care platform", color: "bg-teal-600", icon: "fa-solid fa-brain", href: "https://nirmalya-panigrahi.github.io/CogniCare/" },
-  { name: "Thought Journal", desc: "Download privacy first CBT journal", color: "bg-teal-600", icon: "fa-solid fa-heart-pulse", href: "https://github.com/nirmalya-panigrahi/CBT-App/releases/download/v1.0.0/MindSyncCBT-windows.zip" },
   { name: "Rewire", desc: "Self-improvement journey", color: "bg-teal-600", icon: "fa-solid fa-arrow-trend-up", href: "https://improve-your-life.lovable.app/" },
   { name: "Easy Prescribe", desc: "Digital prescription and medication workflow tool", color: "bg-red-600", icon: "fa-solid fa-prescription-bottle-medical", href: "https://nirmalya-panigrahi.github.io/easy-prescribe/" },
   { name: "Medical Carepath", desc: "Clinical care pathway guide", color: "bg-red-600", icon: "fa-solid fa-notes-medical", href: "https://nirmalya-panigrahi.github.io/medical-carepath/" },
-
+  //{ name: "Thought Journal", desc: "Download privacy first CBT journal", color: "bg-teal-600", icon: "fa-solid fa-heart-pulse", href: "https://github.com/nirmalya-panigrahi/CBT-App/releases/download/v1.0.0/MindSyncCBT-windows.zip" },
+  	
   // 6. Science & Engineering (bg-purple-600)
   /*
   { name: "Structural Engineering Bench", desc: "Structural engineering analysis workbench", color: "bg-purple-600", icon: "fa-solid fa-building", href: "https://nirmalya-panigrahi.github.io/Structural-Engineering-Bench/" },
