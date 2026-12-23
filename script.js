@@ -72,6 +72,7 @@ const APPS = [
   */
   { name: "Engineering Bench", desc: "Multi-discipline engineering workbench", color: "bg-purple-600", icon: "fa-solid fa-wrench", href: "https://nirmalya-panigrahi.github.io/engineering-bench/" },
   { name: "Standard Model Physics", desc: "Particle physics interactive model", color: "bg-purple-600", icon: "fa-solid fa-atom", href: "https://nirmalya-panigrahi.github.io/Standard-Model-Physics/" },
+  { name: "Olympiad Guide", desc: "Competitive exam and Olympiad preparation guide", color: "bg-amber-500", icon: "fa-solid fa-trophy", href: "https://nirmalya-panigrahi.github.io/Olympiad-guide/" },
   { name: "Chaos Model Thinking", desc: "Complex systems simulations", color: "bg-purple-600", icon: "fa-solid fa-diagram-project", href: "https://nirmalya-panigrahi.github.io/Chaos-Model-Thinking/" },
 
   // 7. Productivity & Utilities (bg-slate-800)
