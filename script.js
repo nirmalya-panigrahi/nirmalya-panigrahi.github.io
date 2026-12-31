@@ -30,9 +30,9 @@ const APPS = [
   // 1. Strategy, Ops & Innovation (bg-blue-700)
   { name: "Business Simulation", desc: "Corporate strategy environment", color: "bg-blue-700", icon: "fa-solid fa-chess-knight", href: "https://business-simulation-beta.vercel.app/" },
   { name: "Automotive SCM", desc: "Digital twin for supply chain", color: "bg-blue-700", icon: "fa-solid fa-computer", href: "https://nirmalya-panigrahi.github.io/automotive-scm-digital-twin/" },
-  { name: "Business Frameworks", desc: "Strategic consulting and problem-solving frameworks", color: "bg-blue-700", icon: "fa-solid fa-sitemap", href: "https://business-frameworks.vercel.app/" },
+  { name: "Business Frameworks", desc: "Strategic problem-solving frameworks", color: "bg-blue-700", icon: "fa-solid fa-sitemap", href: "https://business-frameworks.vercel.app/" },
   { name: "Innovation Coach", desc: "Corporate venture and design thinking", color: "bg-amber-500", icon: "fa-solid fa-rocket", href: "https://nirmalya-panigrahi.github.io/innovation-coach/" },
-  { name: "Business Assessments", desc: "Business readiness and diagnostic assessments", color: "bg-amber-500", icon: "fa-solid fa-clipboard-check", href: "https://nirmalya-panigrahi.github.io/business-assessments/" },
+  { name: "Business Assessments", desc: "Business diagnostic assessments", color: "bg-amber-500", icon: "fa-solid fa-clipboard-check", href: "https://nirmalya-panigrahi.github.io/business-assessments/" },
   /*
   { name: "Laptop SCM Digital Twin", desc: "Digital twin for laptop supply chain", color: "bg-blue-700", icon: "fa-solid fa-laptop", href: "https://nirmalya-panigrahi.github.io/laptop-scm-digital-twin/" },
   { name: "Ideation Coach", desc: "Structured brainstorming framework", color: "bg-blue-700", icon: "fa-solid fa-lightbulb", href: "https://ideation-coach.vercel.app/" },
@@ -43,7 +43,7 @@ const APPS = [
   */
 
   // 3. Finance (bg-green-600)
-  { name: "AI Cost Estimate", desc: "AI deployment and token cost calculator", color: "bg-green-600", icon: "fa-solid fa-calculator", href: "https://nirmalya-panigrahi.github.io/AI-Cost-Estimate/" },
+  { name: "AI Cost Estimate", desc: "AI deployment cost calculator", color: "bg-green-600", icon: "fa-solid fa-calculator", href: "https://nirmalya-panigrahi.github.io/AI-Cost-Estimate/" },
   { name: "Financial Decision Modelling", desc: "Quantitative financial decision simulator", color: "bg-green-600", icon: "fa-solid fa-scale-balanced", href: "https://nirmalya-panigrahi.github.io/Financial-Decision-Modelling/" },
   { name: "Fin Calc", desc: "Complex operation finance", color: "bg-green-600", icon: "fa-solid fa-briefcase", href: "https://np-fin.lovable.app" },
   { name: "Ind Pay Visualizer", desc: "Payment systems visualization", color: "bg-green-600", icon: "fa-solid fa-chart-pie", href: "https://nirmalya-panigrahi.github.io/ind-pay-visualizer/" },
@@ -59,7 +59,7 @@ const APPS = [
   { name: "Medical Calc", desc: "Healthcare professional tool", color: "bg-teal-600", icon: "fa-solid fa-stethoscope", href: "https://np-medical-calc.vercel.app/" },
   { name: "CogniCare", desc: "Cognitive health and care platform", color: "bg-teal-600", icon: "fa-solid fa-brain", href: "https://nirmalya-panigrahi.github.io/CogniCare/" },
   { name: "Rewire", desc: "Self-improvement journey", color: "bg-teal-600", icon: "fa-solid fa-arrow-trend-up", href: "https://improve-your-life.lovable.app/" },
-  { name: "Easy Prescribe", desc: "Digital prescription and medication workflow tool", color: "bg-teal-600", icon: "fa-solid fa-prescription-bottle-medical", href: "https://nirmalya-panigrahi.github.io/easy-prescribe/" },
+  { name: "Easy Prescribe", desc: "Digital prescription tool", color: "bg-teal-600", icon: "fa-solid fa-prescription-bottle-medical", href: "https://nirmalya-panigrahi.github.io/easy-prescribe/" },
   //{ name: "Thought Journal", desc: "Download privacy first CBT journal", color: "bg-teal-600", icon: "fa-solid fa-heart-pulse", href: "https://github.com/nirmalya-panigrahi/CBT-App/releases/download/v1.0.0/MindSyncCBT-windows.zip" },
   //{ name: "Medical Carepath", desc: "Clinical care pathway guide", color: "bg-red-600", icon: "fa-solid fa-notes-medical", href: "https://nirmalya-panigrahi.github.io/medical-carepath/" },
   	
@@ -72,7 +72,7 @@ const APPS = [
   */
   { name: "Engineering Bench", desc: "Multi-discipline engineering workbench", color: "bg-purple-600", icon: "fa-solid fa-wrench", href: "https://nirmalya-panigrahi.github.io/engineering-bench/" },
   { name: "Standard Model Physics", desc: "Particle physics interactive model", color: "bg-purple-600", icon: "fa-solid fa-atom", href: "https://nirmalya-panigrahi.github.io/Standard-Model-Physics/" },
-  { name: "Olympiad Guide", desc: "Competitive exam and Olympiad preparation guide", color: "bg-purple-600", icon: "fa-solid fa-trophy", href: "https://nirmalya-panigrahi.github.io/Olympiad-guide/" },
+  { name: "Olympiad Guide", desc: "International Olympiad preparation guide", color: "bg-purple-600", icon: "fa-solid fa-trophy", href: "https://nirmalya-panigrahi.github.io/Olympiad-guide/" },
   { name: "Chaos Model Thinking", desc: "Complex systems simulations", color: "bg-purple-600", icon: "fa-solid fa-diagram-project", href: "https://nirmalya-panigrahi.github.io/Chaos-Model-Thinking/" },
 
   // 7. Productivity & Utilities (bg-slate-800)
@@ -80,12 +80,12 @@ const APPS = [
   { name: "PNG to PPT", desc: "Convert PNG images into PowerPoint decks", color: "bg-slate-800", icon: "fa-solid fa-file-powerpoint", href: "https://png-to-ppt.vercel.app/" },
   { name: "Mind Your Subscription", desc: "SaaS subscription management", color: "bg-slate-800", icon: "fa-solid fa-wand-magic-sparkles", href: "https://mind-your-subscription.vercel.app/" },
   { name: "Forest Focus", desc: "Nature-based productivity", color: "bg-slate-800", icon: "fa-solid fa-tree", href: "https://nirmalya-panigrahi.github.io/Forest-focus-game/" },
-  { name: "Knolly Social Media", desc: "Social media analytics and content platform", color: "bg-slate-800", icon: "fa-solid fa-share-nodes", href: "https://sciencetwitter.vercel.app/" },
+  { name: "Knolly Social Media", desc: "Twitter for research papers", color: "bg-slate-800", icon: "fa-solid fa-share-nodes", href: "https://sciencetwitter.vercel.app/" },
 
   // 8. Culture & Art (bg-orange-600)
   { name: "Utkala Odisha", desc: "Cultural showcase of Odisha", color: "bg-orange-600", icon: "fa-solid fa-landmark", href: "https://nirmalya-panigrahi.github.io/Utkala-odisha-website/" },
   { name: "Ragamala", desc: "Indian classical raga and art explorer", color: "bg-orange-600", icon: "fa-solid fa-music", href: "https://nirmalya-panigrahi.github.io/ragamala/" },
-  { name: "Celestial Rhythm", desc: "Interactive rhythm and astronomical soundscape", color: "bg-orange-600", icon: "fa-solid fa-star", href: "https://nirmalya-panigrahi.github.io/Celestial-Rhythm/" },
+  { name: "Celestial Rhythm", desc: "Interactive astronomical soundscape", color: "bg-orange-600", icon: "fa-solid fa-star", href: "https://nirmalya-panigrahi.github.io/Celestial-Rhythm/" },
   //{ name: "Vedic Guide", desc: "Vedic concepts and cultural reference guide", color: "bg-orange-600", icon: "fa-solid fa-book-open", href: "https://nirmalya-panigrahi.github.io/vedic-guide/" },
   { name: "Chitra Art Guide", desc: "AI-assisted art exploration", color: "bg-orange-600", icon: "fa-solid fa-palette", href: "https://nirmalya-panigrahi.github.io/Chitra-art-guide/" },
 
@@ -95,7 +95,7 @@ const APPS = [
   { name: "Stellar Game", desc: "Space-themed battle", color: "bg-rose-500", icon: "fa-solid fa-rocket", href: "https://nirmalya-panigrahi.github.io/Stellar-game/" },
   { name: "Singularity", desc: "Strategic navigation", color: "bg-rose-500", icon: "fa-solid fa-earth-americas", href: "https://nirmalya-panigrahi.github.io/Singularity-game/" },
   { name: "Unquote", desc: "Minimalist word game", color: "bg-rose-500", icon: "fa-solid fa-font", href: "https://nirmalya-panigrahi.github.io/Unquote-word-game/" },
-  { name: "Pantheon Clash", desc: "Mythological battle and strategy game", color: "bg-rose-500", icon: "fa-solid fa-shield-halved", href: "https://pantheon-clash-game.vercel.app/" },
+  { name: "Pantheon Clash", desc: "Mythological battle royale", color: "bg-rose-500", icon: "fa-solid fa-shield-halved", href: "https://pantheon-clash-game.vercel.app/" },
 ];
 
 const PARTNER_LOGOS = [
