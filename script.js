@@ -30,8 +30,8 @@ const APPS = [
   // 1. Strategy, Ops & Innovation (bg-blue-700)
   { name: "Business Simulation", desc: "Corporate strategy environment", color: "bg-blue-700", icon: "fa-solid fa-chess-knight", href: "https://business-simulation-beta.vercel.app/" },
   { name: "Business Frameworks", desc: "Strategic problem-solving frameworks", color: "bg-blue-700", icon: "fa-solid fa-sitemap", href: "https://business-frameworks.vercel.app/" },
-  { name: "Innovation Coach", desc: "Corporate venture and design thinking", color: "bg-amber-500", icon: "fa-solid fa-rocket", href: "https://nirmalya-panigrahi.github.io/innovation-coach/" },
-  { name: "Business Assessments", desc: "Business diagnostic assessments", color: "bg-amber-500", icon: "fa-solid fa-clipboard-check", href: "https://nirmalya-panigrahi.github.io/business-assessments/" },
+  { name: "Innovation Coach", desc: "Corporate venture and design thinking", color: "bg-blue-700", icon: "fa-solid fa-rocket", href: "https://nirmalya-panigrahi.github.io/innovation-coach/" },
+  { name: "Business Assessments", desc: "Business diagnostic assessments", color: "bg-blue-700", icon: "fa-solid fa-clipboard-check", href: "https://nirmalya-panigrahi.github.io/business-assessments/" },
   /*
   { name: "Laptop SCM Digital Twin", desc: "Digital twin for laptop supply chain", color: "bg-blue-700", icon: "fa-solid fa-laptop", href: "https://nirmalya-panigrahi.github.io/laptop-scm-digital-twin/" },
   { name: "Ideation Coach", desc: "Structured brainstorming framework", color: "bg-blue-700", icon: "fa-solid fa-lightbulb", href: "https://ideation-coach.vercel.app/" },
@@ -74,13 +74,13 @@ const APPS = [
   { name: "Olympiad Guide", desc: "International Olympiad preparation guide", color: "bg-purple-600", icon: "fa-solid fa-trophy", href: "https://nirmalya-panigrahi.github.io/Olympiad-guide/" },
   { name: "Chaos Model Thinking", desc: "Complex systems simulations", color: "bg-purple-600", icon: "fa-solid fa-diagram-project", href: "https://nirmalya-panigrahi.github.io/Chaos-Model-Thinking/" },
 
-  // 7. Productivity & Utilities (bg-slate-800)
-  { name: "Executive Charts", desc: "AI-powered executive chart builder", color: "bg-slate-800", icon: "fa-solid fa-chart-line", href: "https://nirmalya-panigrahi.github.io/Executive-Charts/" },
-  { name: "PNG to PPT", desc: "Convert PNG images into PowerPoint decks", color: "bg-slate-800", icon: "fa-solid fa-file-powerpoint", href: "https://png-to-ppt.vercel.app/" },
-  { name: "Automotive SCM", desc: "Digital twin for supply chain", color: "bg-blue-700", icon: "fa-solid fa-computer", href: "https://nirmalya-panigrahi.github.io/automotive-scm-digital-twin/" },
-  { name: "Mind Your Subscription", desc: "SaaS subscription management", color: "bg-slate-800", icon: "fa-solid fa-wand-magic-sparkles", href: "https://mind-your-subscription.vercel.app/" },
-  { name: "Forest Focus", desc: "Nature-based productivity", color: "bg-slate-800", icon: "fa-solid fa-tree", href: "https://nirmalya-panigrahi.github.io/Forest-focus-game/" },
-  { name: "Knolly Social Media", desc: "Twitter for research papers", color: "bg-slate-800", icon: "fa-solid fa-share-nodes", href: "https://sciencetwitter.vercel.app/" },
+  // 7. Productivity & Utilities (bg-amber-500)
+  { name: "Executive Charts", desc: "AI-powered executive chart builder", color: "bg-amber-500", icon: "fa-solid fa-chart-line", href: "https://nirmalya-panigrahi.github.io/Executive-Charts/" },
+  { name: "PNG to PPT", desc: "Convert PNG images into PowerPoint decks", color: "bg-amber-500", icon: "fa-solid fa-file-powerpoint", href: "https://png-to-ppt.vercel.app/" },
+  { name: "Automotive SCM", desc: "Digital twin for supply chain", color: "bg-amber-500", icon: "fa-solid fa-computer", href: "https://nirmalya-panigrahi.github.io/automotive-scm-digital-twin/" },
+  { name: "Mind Your Subscription", desc: "SaaS subscription management", color: "bg-amber-500", icon: "fa-solid fa-wand-magic-sparkles", href: "https://mind-your-subscription.vercel.app/" },
+  { name: "Forest Focus", desc: "Nature-based productivity", color: "bg-amber-500", icon: "fa-solid fa-tree", href: "https://nirmalya-panigrahi.github.io/Forest-focus-game/" },
+  { name: "Knolly Social Media", desc: "Twitter for research papers", color: "bg-amber-500", icon: "fa-solid fa-share-nodes", href: "https://sciencetwitter.vercel.app/" },
 
   // 8. Culture & Art (bg-orange-600)
   { name: "Utkala Odisha", desc: "Cultural showcase of Odisha", color: "bg-orange-600", icon: "fa-solid fa-landmark", href: "https://nirmalya-panigrahi.github.io/Utkala-odisha-website/" },
