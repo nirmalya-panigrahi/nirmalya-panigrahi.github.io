@@ -29,7 +29,7 @@ const CONTACT_LINKS = [
 const APPS = [
   // 1. Strategy, Ops & Innovation (bg-blue-700)
   { name: "Business Simulation", desc: "Corporate strategy environment", color: "bg-blue-700", icon: "fa-solid fa-chess-knight", href: "https://nirmalya-panigrahi.github.io/Business-simulation-web/" },
-  { name: "Business Frameworks", desc: "Strategic problem-solving frameworks", color: "bg-blue-700", icon: "fa-solid fa-sitemap", href: "https://business-frameworks.vercel.app/" },
+  { name: "Business Frameworks", desc: "Strategic problem-solving frameworks", color: "bg-blue-700", icon: "fa-solid fa-sitemap", href: "https://nirmalya-panigrahi.github.io/Business-frameworks/" },
   { name: "Innovation Coach", desc: "Corporate venture and design thinking", color: "bg-blue-700", icon: "fa-solid fa-rocket", href: "https://nirmalya-panigrahi.github.io/innovation-coach/" },
   { name: "Business Assessments", desc: "Business diagnostic assessments", color: "bg-blue-700", icon: "fa-solid fa-clipboard-check", href: "https://nirmalya-panigrahi.github.io/business-assessments/" },
   /*
