@@ -78,7 +78,7 @@ const APPS = [
   { name: "Executive Charts", desc: "AI-powered executive chart builder", color: "bg-amber-500", icon: "fa-solid fa-chart-line", href: "https://nirmalya-panigrahi.github.io/Executive-Charts/" },
   { name: "PNG to PPT", desc: "Convert PNG images into PowerPoint decks", color: "bg-amber-500", icon: "fa-solid fa-file-powerpoint", href: "https://png-to-ppt.vercel.app/" },
   { name: "Automotive SCM", desc: "Digital twin for supply chain", color: "bg-amber-500", icon: "fa-solid fa-computer", href: "https://nirmalya-panigrahi.github.io/automotive-scm-digital-twin/" },
-  { name: "Mind Your Subscription", desc: "SaaS subscription management", color: "bg-amber-500", icon: "fa-solid fa-wand-magic-sparkles", href: "https://mind-your-subscription.vercel.app/" },
+  { name: "Mind Your Subscription", desc: "SaaS subscription management", color: "bg-amber-500", icon: "fa-solid fa-wand-magic-sparkles", href: "https://nirmalya-panigrahi.github.io/mind-your-subscription/" },
   { name: "Forest Focus", desc: "Nature-based productivity", color: "bg-amber-500", icon: "fa-solid fa-tree", href: "https://nirmalya-panigrahi.github.io/Forest-focus-game/" },
   { name: "Knolly Social Media", desc: "Twitter for research papers", color: "bg-amber-500", icon: "fa-solid fa-share-nodes", href: "https://sciencetwitter.vercel.app/" },
 
