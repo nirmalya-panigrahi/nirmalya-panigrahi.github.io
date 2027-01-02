@@ -55,7 +55,7 @@ const APPS = [
   */
 
   // 5. Health & Wellbeing (bg-teal-600)
-  { name: "Medical Calc", desc: "Healthcare professional tool", color: "bg-teal-600", icon: "fa-solid fa-stethoscope", href: "https://np-medical-calc.vercel.app/" },
+  { name: "Medical Calc", desc: "Healthcare professional tool", color: "bg-teal-600", icon: "fa-solid fa-stethoscope", href: "https://nirmalya-panigrahi.github.io/medical-calc/" },
   { name: "CogniCare", desc: "Cognitive health and care platform", color: "bg-teal-600", icon: "fa-solid fa-brain", href: "https://nirmalya-panigrahi.github.io/CogniCare/" },
   { name: "Rewire", desc: "Self-improvement journey", color: "bg-teal-600", icon: "fa-solid fa-arrow-trend-up", href: "https://improve-your-life.lovable.app/" },
   { name: "Easy Prescribe", desc: "Digital prescription tool", color: "bg-teal-600", icon: "fa-solid fa-prescription-bottle-medical", href: "https://nirmalya-panigrahi.github.io/easy-prescribe/" },
